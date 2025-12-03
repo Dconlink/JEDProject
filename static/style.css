@@ -1,0 +1,52 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+.logdb{
+    padding-left: 70px;
+    height: auto;
+    background-color: red;
+    margin-left: 50px;
+}
+.imgdb{
+    width: 350px;
+    height: 300px;
+    border-radius: 5px;
+    box-shadow: 2cap;
+}
+.loginImg{
+    width: 100%;
+    height: 100%;
+    
+
+}
+
+fieldset{
+    
+    border-color: antiquewhite;
+    background-color: aliceblue;
+}
+.mapimg{
+    width: 60%;
+    height: 40%;
+}
+.label-space{
+    padding-left: 35px;
+}
+.subReg{
+    width: 100%;
+    height: 50px;
+    background-color: pink;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    border-radius:  15px;
+
+}
+.section-header{
+    padding-top: 10%; 
+    margin-top: 5%;
+    padding-left:5%;
+}
